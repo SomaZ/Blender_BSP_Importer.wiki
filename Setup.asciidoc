@@ -1,4 +1,4 @@
-## How to install:
+## How to install
 
  - Download the addon zip file (see attachments below)
  - Open Blender
