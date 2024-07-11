@@ -4,7 +4,7 @@ Blender versions 2.93 to 4.1 are supported right now
 
 Content (WIP):
  - [Setup](https://github.com/SomaZ/Blender_BSP_Importer/wiki/Setup)
- - Import BSP files
+ - [Importing BSP files](https://github.com/SomaZ/Blender_BSP_Importer/wiki/Importing-BSP-files)
  - Bake lighting
  - Edit vertices (normals, texture coordinates)
  - Entity Modding
