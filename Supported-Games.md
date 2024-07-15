@@ -8,7 +8,7 @@ Please do not use this addon to copy or steal another creators work. Always ask 
 | Darsana | :heavy_check_mark: | :question: | |
 | Doombringer | :heavy_check_mark: | :question: | |
 | FAKK2 | :heavy_check_mark: | :x: | |
-| Iron Grip: Warlord | :x: | :x: | |
+| Iron Grip: Warlord | :x: | :x: | File format description needed |
 | Medal of Honor Allied Assault | :x: | :x: | File format description needed |
 | MegaMan Arena | :heavy_check_mark: | :question: | |
 | MONKEYS of DOOM | :heavy_check_mark: | :question: | |
@@ -36,5 +36,6 @@ Please do not use this addon to copy or steal another creators work. Always ask 
 | Warsow | :heavy_check_mark: | :question: | |
 | Wolfenstein Enemy Territory | :heavy_check_mark: | :question: | Missing some major shader instructions |
 | World of Padman | :heavy_check_mark: | :question: | |
-| WRATH | :heavy_check_mark: | :question: | Some precomuted lighting is not importing correctly |
+| WRATH | :heavy_check_mark: | :question: | Some precomputed lighting is not importing correctly |
 | Xonotic | :heavy_check_mark: | :question: | |
+| ZEQ2 | :heavy_check_mark: | :question: | Major issues |
