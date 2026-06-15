@@ -5,11 +5,11 @@ Theres two types of maps you might want to light. Existing maps without source f
 This only requires one additional q3map2 compile flag. The "-nocollapse" light stage flag will make sure your surface lightmap texture coordinates won't be stacked on top of each other when lighting on surfaces is concidered equal. Stacking surfaces based on the q3map2 lighting algorithm will lead to incorrect light bakes in Blender because it won't match in Blender most of the time. This will create more lightmaps than without this flag, which might get you in trouble with the limit of 255 lightmaps per map. In order to work correctly you have to have some lights in your map before compile. They don't have to match your vision for the lighting as lighting will be completely redone in Blender. If you already have a proper light rig, you can import all lights later via the .map importer of the addon. Just use the "Only lights" setting. 
 
 ## Lightmap tcs without map source file
-Working on maps you can't simply recompile with q3map2 is a little more complicated. Using an addon for uv packing with UDIM support is recommended as doing this manually is a tedious task. A free addon you can use is [UV-Packer](https://www.uv-packer.com/blender/). The main workflow for this looks like this:
- - Open the "UV Editing" workspace
- - Select the "LightmapUV" UV Map in the top right corner of the UV Editor window
- - Repack only the surfaces where all vertices are part of the "Lightmapped" vertex group into UDIMs of the same dimension as the lightmap atlas
- - Scale down the uvs into [0 - 1] range
+~~Working on maps you can't simply recompile with q3map2 is a little more complicated. Using an addon for uv packing with UDIM support is recommended as doing this manually is a tedious task. A free addon you can use is [UV-Packer](https://www.uv-packer.com/blender/). The main workflow for this looks like this:~~
+ - ~~Open the "UV Editing" workspace~~
+ - ~~Select the "LightmapUV" UV Map in the top right corner of the UV Editor window~~
+ - ~~Repack only the surfaces where all vertices are part of the "Lightmapped" vertex group into UDIMs of the same dimension as the lightmap atlas~~
+ - ~~Scale down the uvs into [0 - 1] range~~
 
 ## Lighting your map
 Just do your thing. Just make sure to configure the viewport color management properly before working on lighting. id Tech 3 does not support HDR lighting so working in the correct exposure level is crutial for good results. For engines with mapoverbrightbits set to 2 exposure needs to be set to 2.0. Engines without overbrightbits need to be set to 0.0.
